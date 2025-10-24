@@ -1,0 +1,118 @@
+/* Importando fontes do Google Fonts para um visual mais moderno */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Roboto:wght@400;700&display=swap');
+
+/* Variáveis de Cores */
+:root {
+    --primary-color: #0077b6; /* Azul Escuro - Confiança e Profissionalismo */
+    --secondary-color-health: #4cc9f0; /* Azul Claro/Ciano - Saúde e Frescor */
+    --secondary-color-money: #ffc300; /* Dourado/Amarelo - Riqueza e Atenção */
+    --accent-color: #f72585; /* Rosa/Vermelho - Urgência e Chamado à Ação */
+    --text-color: #333333;
+    --background-light: #f4f8ff; /* Fundo muito claro */
+    --card-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-light);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    margin-bottom: 10px;
+    font-size: 2.5em;
+}
+
+header p {
+    font-size: 1.2em;
+    font-weight: 400;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: var(--card-shadow);
+}
+
+/* Estilo das Abas (Tabs) */
+.tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.tab-button {
+    background-color: #eeeeee;
+    border: none;
+    padding: 15px 35px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border-radius: 8px 8px 0 0;
+    margin: 0 5px;
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.tab-button:hover {
+    background-color: #dddddd;
+}
+
+/* Cor Ativa para Saúde/Emagrecimento */
+.tab-button:nth-child(1).active {
+    background-color: var(--secondary-color-health);
+    color: white;
+    box-shadow: 0 4px 6px rgba(76, 201, 240, 0.3);
+}
+
+/* Cor Ativa para Dinheiro/Finanças */
+.tab-button:nth-child(2).active {
+    background-color: var(--secondary-color-money);
+    color: var(--text-color); /* Texto escuro para contraste no dourado */
+    box-shadow: 0 4px 6px rgba(255, 195, 0, 0.4);
+}
+
+/* Conteúdo da Aba */
+.tab-content {
+    display: none;
+    padding: 20px;
+    text-align: center;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.tab-content h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 1.8em;
+    margin-bottom: 25px;
+    color: var(--primary-color);
+}
+
+/* Estilo da caixa de descrição */
+.description-box {
+    text-align: left;
+    background-color: #ffffff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    margin
